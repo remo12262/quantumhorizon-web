@@ -10,7 +10,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://quantumhorizon-web.onrender.com/" />
 <meta property="og:title" content="QuantumHorizon — AI & Quantum Intelligence Hub" />
-<meta property="og:description" content="Piattaforme AI italiane per cybersecurity post-quantistica, intelligence strategica e sanità pubblica. 16 piattaforme e strumenti, powered by Claude AI. Made in Italy." />
+<meta property="og:description" content="Piattaforme AI italiane per cybersecurity post-quantistica, intelligence strategica e sanità pubblica. 19 piattaforme e strumenti, powered by Claude AI. Made in Italy." />
 <meta property="og:image" content="https://quantumhorizon-web.onrender.com/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -20,7 +20,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="QuantumHorizon — AI & Quantum Intelligence Hub" />
-<meta name="twitter:description" content="Piattaforme AI italiane per cybersecurity post-quantistica, intelligence strategica e sanità pubblica. 16 piattaforme e strumenti. Made in Italy." />
+<meta name="twitter:description" content="Piattaforme AI italiane per cybersecurity post-quantistica, intelligence strategica e sanità pubblica. 19 piattaforme e strumenti. Made in Italy." />
 <meta name="twitter:image" content="https://quantumhorizon-web.onrender.com/og-image.png" />
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -59,6 +59,8 @@ nav {
 .nav-links { display: flex; gap: 2rem; list-style: none; }
 .nav-links a { font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.2s; }
 .nav-links a:hover { color: rgba(255,255,255,0.8); }
+.nav-links .nav-main a { color: var(--gold2); font-weight: 500; white-space: nowrap; }
+.nav-links .nav-main a:hover { color: #fff; }
 .nav-right { display: flex; align-items: center; gap: 0.75rem; }
 .lang-toggle { display: flex; gap: 0.25rem; }
 .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.4); padding: 4px 10px; font-size: 0.65rem; font-family: 'DM Mono', monospace; cursor: pointer; border-radius: 2px; transition: all 0.2s; letter-spacing: 1px; }
@@ -119,6 +121,11 @@ hr { border: none; border-top: 1px solid var(--border); margin: 0; }
 .prod-name.red { color: var(--red); }
 .prod-desc { color: var(--mid); font-size: 0.82rem; line-height: 1.6; }
 
+.group-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--ink); margin: 3rem 0 1.25rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+.sec-h2 + .group-title { margin-top: 0; }
+.card-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; }
+.card-tags .prod-badge { margin-bottom: 0; }
+
 .mission-wrap { max-width: 780px; }
 .mission-quote { font-family: 'Playfair Display', serif; font-size: clamp(1.2rem, 2.5vw, 1.7rem); font-style: italic; color: var(--ink); line-height: 1.45; padding-left: 1.5rem; border-left: 3px solid var(--gold2); margin-bottom: 1.5rem; }
 .mission-body { font-size: 0.92rem; color: var(--mid); line-height: 1.8; }
@@ -141,6 +148,8 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
 .foot-links a { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.3); text-decoration: none; transition: color 0.2s; }
 .foot-links a:hover { color: rgba(255,255,255,0.7); }
 .foot-copy { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 1px; }
+.foot-parent { width: 100%; text-align: center; font-size: 0.82rem; line-height: 1.6; color: rgba(255,255,255,0.7); border-top: 1px solid rgba(255,255,255,0.12); padding-top: 1rem; }
+.foot-parent a { color: var(--gold2); font-weight: 600; }
 
 .social-bar {
   position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 200;
@@ -159,14 +168,25 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
 .social-btn.tw { background: #000; color: #fff; font-size: 0.85rem; }
 .social-btn.wa { background: #25D366; color: #fff; font-size: 0.75rem; font-family: 'DM Sans', sans-serif; }
 
+@media (max-width: 1100px) {
+  nav { height: auto; flex-wrap: wrap; }
+  .nav-logo, .nav-right { min-height: 60px; }
+  .nav-links { order: 3; width: 100%; justify-content: center; padding: 0.7rem 0; border-top: 1px solid rgba(255,255,255,0.1); }
+}
 @media (max-width: 768px) {
   nav { padding: 0 1.25rem; }
-  .nav-links { display: none; }
+  .nav-links li:not(.nav-main) { display: none; }
   .hero { padding: 3.5rem 1.5rem 3rem; }
   .section { padding: 3.5rem 1.5rem; }
-  footer { padding: 1.5rem; flex-direction: column; text-align: center; }
+  footer { padding: 1.5rem 1.5rem 5rem; flex-direction: column; text-align: center; }
   .social-bar { bottom: 1rem; right: 1rem; padding: 0.5rem 0.75rem; }
   .social-label { display: none; }
+  .foot-links { flex-wrap: wrap; justify-content: center; }
+  .fp-arrow { right: 0.75rem; }
+}
+@media (max-width: 420px) {
+  nav { padding: 0 1rem; }
+  .nav-cta { display: none; }
 }
 </style>
 </head>
@@ -182,6 +202,7 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
     <li><a href="#mission">Mission</a></li>
     <li><a href="#investors">Investitori</a></li>
     <li><a href="#contact">Contatti</a></li>
+    <li class="nav-main"><a href="https://www.quantumhorizon.it" data-it="Quantum Horizon Italia" data-en="Quantum Horizon Italy">Quantum Horizon Italia</a></li>
   </ul>
   <div class="nav-right">
     <div class="lang-toggle">
@@ -202,7 +223,7 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
       <a href="#investors" class="btn-outline" data-it="Per investitori" data-en="For investors">Per investitori</a>
     </div>
     <div class="hero-stats">
-      <div><div class="stat-n">16</div><div class="stat-l" data-it="Piattaforme e strumenti" data-en="Platforms and tools">Piattaforme e strumenti</div></div>
+      <div><div class="stat-n">19</div><div class="stat-l" data-it="Piattaforme e strumenti" data-en="Platforms and tools">Piattaforme e strumenti</div></div>
       <div><div class="stat-n">NIST</div><div class="stat-l" data-it="Standard post-quantum" data-en="Post-quantum standard">Standard post-quantum</div></div>
       <div><div class="stat-n">100%</div><div class="stat-l" data-it="Made in Italy" data-en="Made in Italy">Made in Italy</div></div>
       <div><div class="stat-n">AI</div><div class="stat-l" data-it="Powered by Claude" data-en="Powered by Claude">Powered by Claude</div></div>
@@ -217,101 +238,126 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
     <span class="sec-eyebrow" data-it="Ecosistema" data-en="Ecosystem">Ecosistema</span>
     <h2 class="sec-h2" data-it="Le nostre <span>piattaforme</span>" data-en="Our <span>platforms</span>">Le nostre <span>piattaforme</span></h2>
 
-    <a href="https://qstrategix.com" target="_blank" class="featured">
+    <h3 class="group-title" data-it="Sicurezza e quantum" data-en="Security and quantum">Sicurezza e quantum</h3>
+    <a href="https://qstrategix.com" target="_blank" rel="noopener" class="featured">
       <span class="fp-tag" data-it="Piattaforma flagship · Quantum Defense Intelligence" data-en="Flagship platform · Quantum Defense Intelligence">Piattaforma flagship · Quantum Defense Intelligence</span>
       <div class="fp-name">Q-STRATEGIX</div>
       <p class="fp-desc" data-it="Tre moduli integrati per la difesa post-quantistica: Q-Assessment, Q-Defense e Q-Shield. Per CISO, PA e infrastrutture critiche." data-en="Three integrated modules for post-quantum defense: Q-Assessment, Q-Defense and Q-Shield. For CISOs, government and critical infrastructure.">Tre moduli integrati per la difesa post-quantistica: Q-Assessment, Q-Defense e Q-Shield. Per CISO, PA e infrastrutture critiche.</p>
       <span class="fp-arrow">→</span>
     </a>
-    <a href="https://healthhorizon.it" target="_blank" class="featured" style="border-left-color:var(--green);">
-      <span class="fp-tag" style="color:var(--green);" data-it="Sanità pubblica · Intelligenza artificiale · Gratuito" data-en="Public health · Artificial intelligence · Free">Sanità pubblica · Intelligenza artificiale · Gratuito</span>
-      <div class="fp-name" style="color:var(--green);">HealthHorizon</div>
-      <p class="fp-desc" data-it="Quattro piattaforme AI gratuite per ASL, Regioni e professionisti del SSN. Dati pubblici ufficiali, fonte e data su ogni dato. Accesso libero senza registrazione." data-en="Four free AI platforms for Italian local health authorities, Regions and National Health Service professionals. Official public data, with source and date on every data point. Open access, no registration.">Quattro piattaforme AI gratuite per ASL, Regioni e professionisti del SSN. Dati pubblici ufficiali, fonte e data su ogni dato. Accesso libero senza registrazione.</p>
-      <span class="fp-arrow" style="color:var(--green);">→</span>
-    </a>
-<a href="https://remo12262.github.io/aegis-ai-backend/Web/app.html" target="_blank" class="featured" style="border-left-color:#1A4A8A;margin-bottom:1.5rem;">
+    <a href="https://remo12262.github.io/aegis-ai-backend/Web/app.html" target="_blank" rel="noopener" class="featured" style="border-left-color:#1A4A8A;margin-bottom:1.5rem;">
   <span class="fp-tag" data-it="AI Security Intelligence · Cybersecurity" data-en="AI Security Intelligence · Cybersecurity">AI Security Intelligence · Cybersecurity</span>
   <div class="fp-name" style="color:#1A4A8A;">AEGIS-AI</div>
-  <p class="fp-desc" data-it="Piattaforma italiana di AI Security Intelligence. Misura l'esposizione alle vulnerabilità scoperte da modelli AI frontier. AES + DRS + GCI in 30 minuti. Scanner live, CVE feed NVD, report PDF executive." data-en="Italian AI Security Intelligence platform. Measures exposure to vulnerabilities discovered by frontier AI models. AES + DRS + GCI in 30 minutes. Live scanner, NVD CVE feed, executive PDF report.">Piattaforma italiana di AI Security Intelligence. Misura l'esposizione alle vulnerabilità scoperte da modelli AI frontier. AES + DRS + GCI in 30 minuti. Scanner live, CVE feed NVD, report PDF executive.</p>
+  <p class="fp-desc" data-it="Ambiente dimostrativo gratuito che mostra come l'intelligenza artificiale può supportare l'analisi delle vulnerabilità. Serve a farsi un'idea, non sostituisce un audit." data-en="Free demonstration environment showing how artificial intelligence can support vulnerability analysis. It gives you an idea; it does not replace an audit.">Ambiente dimostrativo gratuito che mostra come l'intelligenza artificiale può supportare l'analisi delle vulnerabilità. Serve a farsi un'idea, non sostituisce un audit.</p>
   <span class="fp-arrow" style="color:#1A4A8A;">→</span>
 </a>
-    <div class="prods-grid" style="margin-bottom:1rem;">
-      <a href="https://quantumcyberlabs.com" target="_blank" class="prod-card">
-        <span class="prod-badge badge-gold" data-it="Cybersecurity · AI" data-en="Cybersecurity · AI">Cybersecurity · AI</span>
-        <div class="prod-name gold">Quantum Risk Advisor</div>
-        <p class="prod-desc" data-it="Assessment post-quantistico in 10 minuti. Quantum Risk Score e roadmap NIST-compliant per CISO e PA." data-en="Post-quantum assessment in 10 minutes. Quantum Risk Score and NIST-compliant roadmap.">Assessment post-quantistico in 10 minuti. Quantum Risk Score e roadmap NIST-compliant per CISO e PA.</p>
+    <h3 class="group-title" data-it="Sanità" data-en="Health">Sanità</h3>
+    <a href="https://healthhorizon.it" target="_blank" rel="noopener" class="featured" style="border-left-color:var(--green);">
+      <span class="fp-tag" style="color:var(--green);" data-it="Sanità pubblica · Intelligenza artificiale · Gratuito" data-en="Public health · Artificial intelligence · Free">Sanità pubblica · Intelligenza artificiale · Gratuito</span>
+      <div class="fp-name" style="color:var(--green);">HealthHorizon</div>
+      <p class="fp-desc" data-it="La piattaforma per i professionisti del Servizio sanitario nazionale: SanitàPro per concorsi e contratto della sanità, HEALTHINT per navigare il sistema sanitario, SentinellaAI per la sorveglianza epidemiologica." data-en="The platform for professionals of the Italian National Health Service: SanitàPro for public competitions and the health sector employment contract, HEALTHINT to navigate the health system, SentinellaAI for epidemiological surveillance.">La piattaforma per i professionisti del Servizio sanitario nazionale: SanitàPro per concorsi e contratto della sanità, HEALTHINT per navigare il sistema sanitario, SentinellaAI per la sorveglianza epidemiologica.</p>
+      <span class="fp-arrow" style="color:var(--green);">→</span>
+    </a>
+    <div class="prods-grid">
+      <a href="https://lavorossn.it" target="_blank" rel="noopener" class="prod-card green">
+        <span class="prod-badge badge-green" data-it="Lavoro in sanità" data-en="Healthcare careers">Lavoro in sanità</span>
+        <div class="prod-name green">LavoroSSN</div>
+        <p class="prod-desc" data-it="Il punto di riferimento per chi lavora nel Servizio sanitario nazionale." data-en="The reference point for people who work in the Italian National Health Service.">Il punto di riferimento per chi lavora nel Servizio sanitario nazionale.</p>
       </a>
-      <a href="https://quantumcyberlabs.com/politicalab.html" target="_blank" class="prod-card red">
-        <span class="badge-abs" data-it="Nuovo" data-en="New">Nuovo</span>
-        <span class="prod-badge badge-red" data-it="Comunicazione Politica · AI" data-en="Political Communication · AI">Comunicazione Politica · AI</span>
-        <div class="prod-name red">PoliticaLab</div>
-        <p class="prod-desc" data-it="Advisor AI per candidati e liste locali. Framing ottimale, parole a rischio e messaggi chiave calibrati sul territorio." data-en="AI advisor for candidates and local lists. Optimal framing, risky words and key messages calibrated to the territory.">Advisor AI per candidati e liste locali. Framing ottimale, parole a rischio e messaggi chiave calibrati sul territorio.</p>
+    </div>
+    <h3 class="group-title" data-it="Per i cittadini" data-en="For citizens">Per i cittadini</h3>
+    <div class="prods-grid">
+      <a href="https://tuttiscreening.it" target="_blank" rel="noopener" class="prod-card">
+        <span class="prod-badge badge-gold" data-it="Prevenzione · Gratuito" data-en="Prevention · Free">Prevenzione · Gratuito</span>
+        <div class="prod-name gold">TuttiScreening</div>
+        <p class="prod-desc" data-it="Scopri in pochi passaggi quali screening oncologici gratuiti ti spettano, in qualunque regione d'Italia." data-en="Find out in a few steps which free cancer screenings you are entitled to, in any Italian region.">Scopri in pochi passaggi quali screening oncologici gratuiti ti spettano, in qualunque regione d'Italia.</p>
       </a>
-      <a href="https://qcryptohub.com" target="_blank" class="prod-card">
-        <span class="prod-badge badge-gold" data-it="Procurement · PA" data-en="Procurement · Government">Procurement · PA</span>
-        <div class="prod-name gold">QCryptoHub</div>
-        <p class="prod-desc" data-it="Generatore AI di documentazione per appalti pubblici. Capitolati e specifiche tecniche conformi al Codice degli Appalti." data-en="AI generator for public procurement documentation. Specifications and technical documents compliant with Italian procurement code.">Generatore AI di documentazione per appalti pubblici. Capitolati e specifiche tecniche conformi al Codice degli Appalti.</p>
-      </a>
-      <a href="/ente-vero/" target="_blank" class="prod-card">
+      <a href="/ente-vero/" target="_blank" rel="noopener" class="prod-card">
         <span class="badge-abs" data-it="Gratuito" data-en="Free">Gratuito</span>
         <span class="prod-badge badge-gold" data-it="Cybersecurity · Cittadini" data-en="Cybersecurity · Citizens">Cybersecurity · Cittadini</span>
         <div class="prod-name gold">Ente Vero</div>
         <p class="prod-desc" data-it="Hai ricevuto un SMS o un'email dal Comune, dall'ASP, dall'INPS o da PagoPA? Ente Vero lo confronta con l'Indice ufficiale delle Pubbliche Amministrazioni e ti dice in pochi secondi se i link portano davvero all'ente o a un sito truffa. Gratuito, senza registrazione: il testo non lascia il tuo dispositivo." data-en="Got a text or email that claims to come from an Italian public body (municipality, health authority, INPS, PagoPA)? Ente Vero checks it against Italy's official Public Administration Index and tells you in seconds whether the links lead to the real body or to a scam site. Free, no sign-up: your text never leaves your device.">Hai ricevuto un SMS o un'email dal Comune, dall'ASP, dall'INPS o da PagoPA? Ente Vero lo confronta con l'Indice ufficiale delle Pubbliche Amministrazioni e ti dice in pochi secondi se i link portano davvero all'ente o a un sito truffa. Gratuito, senza registrazione: il testo non lascia il tuo dispositivo.</p>
       </a>
+      <a href="https://risarcia.onrender.com" target="_blank" rel="noopener" class="prod-card">
+        <span class="prod-badge badge-gold" data-it="Diritti digitali · Versione di prova" data-en="Digital rights · Trial version">Diritti digitali · Versione di prova</span>
+        <div class="prod-name gold">RisarcIA</div>
+        <p class="prod-desc" data-it="Un sistema di intelligenza artificiale ti ha causato un danno? Un referto sbagliato, un investimento suggerito da un algoritmo, un acquisto fatto da un assistente digitale. In meno di cinque minuti capisci quali strade puoi valutare e quali prove conservare. Orientamento gratuito, non consulenza legale." data-en="Has an artificial intelligence system caused you harm? A wrong medical report, an investment suggested by an algorithm, a purchase made by a digital assistant. In less than five minutes you learn which options you can consider and which evidence to keep. Free guidance, not legal advice.">Un sistema di intelligenza artificiale ti ha causato un danno? Un referto sbagliato, un investimento suggerito da un algoritmo, un acquisto fatto da un assistente digitale. In meno di cinque minuti capisci quali strade puoi valutare e quali prove conservare. Orientamento gratuito, non consulenza legale.</p>
+        <div class="card-tags">
+          <span class="prod-badge badge-gold" data-it="Versione di prova" data-en="Trial version">Versione di prova</span>
+          <span class="prod-badge badge-gold" data-it="Su invito" data-en="By invitation">Su invito</span>
+          <span class="prod-badge badge-gold" data-it="Nessuna registrazione" data-en="No sign-up">Nessuna registrazione</span>
+        </div>
+      </a>
     </div>
-
-    <div class="prods-grid prods-grid-2" style="margin-bottom:1rem;">
-      <a href="https://remo12262.github.io/vaultiq-web-demo/" target="_blank" class="prod-card" style="border-left-color:#534AB7;">
+    <h3 class="group-title" data-it="Politica" data-en="Politics">Politica</h3>
+    <div class="prods-grid">
+      <a href="https://quantumcyberlabs.com/politicalab.html" target="_blank" rel="noopener" class="prod-card red">
+        <span class="badge-abs" data-it="Nuovo" data-en="New">Nuovo</span>
+        <span class="prod-badge badge-red" data-it="Comunicazione Politica · AI" data-en="Political Communication · AI">Comunicazione Politica · AI</span>
+        <div class="prod-name red">PoliticaLab</div>
+        <p class="prod-desc" data-it="Advisor AI per candidati e liste locali. Framing ottimale, parole a rischio e messaggi chiave calibrati sul territorio." data-en="AI advisor for candidates and local lists. Optimal framing, risky words and key messages calibrated to the territory.">Advisor AI per candidati e liste locali. Framing ottimale, parole a rischio e messaggi chiave calibrati sul territorio.</p>
+      </a>
+    </div>
+    <h3 class="group-title" data-it="Altri strumenti" data-en="Other tools">Altri strumenti</h3>
+    <div class="prods-grid">
+      <a href="https://quantumcyberlabs.com" target="_blank" rel="noopener" class="prod-card">
+        <span class="prod-badge badge-gold" data-it="Cybersecurity · AI" data-en="Cybersecurity · AI">Cybersecurity · AI</span>
+        <div class="prod-name gold">Quantum Risk Advisor</div>
+        <p class="prod-desc" data-it="Assessment post-quantistico in 10 minuti. Quantum Risk Score e roadmap NIST-compliant per CISO e PA." data-en="Post-quantum assessment in 10 minutes. Quantum Risk Score and NIST-compliant roadmap.">Assessment post-quantistico in 10 minuti. Quantum Risk Score e roadmap NIST-compliant per CISO e PA.</p>
+      </a>
+      <a href="https://qcryptohub.com" target="_blank" rel="noopener" class="prod-card">
+        <span class="prod-badge badge-gold" data-it="Procurement · PA" data-en="Procurement · Government">Procurement · PA</span>
+        <div class="prod-name gold">QCryptoHub</div>
+        <p class="prod-desc" data-it="Generatore AI di documentazione per appalti pubblici. Capitolati e specifiche tecniche conformi al Codice degli Appalti." data-en="AI generator for public procurement documentation. Specifications and technical documents compliant with Italian procurement code.">Generatore AI di documentazione per appalti pubblici. Capitolati e specifiche tecniche conformi al Codice degli Appalti.</p>
+      </a>
+      <a href="https://remo12262.github.io/vaultiq-web-demo/" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#534AB7;">
         <span class="badge-abs" style="background:#534AB7;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(83,74,183,0.1);color:#534AB7;" data-it="InsurTech · AI · Brevettabile" data-en="InsurTech · AI · Patentable">InsurTech · AI · Brevettabile</span>
         <div class="prod-name" style="color:#534AB7;">VaultIQ</div>
         <p class="prod-desc" data-it="Primo Personal Risk Score assicurativo italiano con Bayesian online learning e contagio da rete sociale. Algoritmo brevettabile, API live, demo interattiva." data-en="First Italian insurance Personal Risk Score with Bayesian online learning and social network contagion. Patentable algorithm, live API, interactive demo.">Primo Personal Risk Score assicurativo italiano con Bayesian online learning e contagio da rete sociale. Algoritmo brevettabile, API live, demo interattiva.</p>
       </a>
-      <a href="https://quantumhorizon.it" target="_blank" class="prod-card">
+      <a href="https://quantumhorizon.it" target="_blank" rel="noopener" class="prod-card">
         <span class="prod-badge badge-gold" data-it="Threat Intelligence · Editoriale" data-en="Threat Intelligence · Editorial">Threat Intelligence · Editoriale</span>
         <div class="prod-name gold">QuantumHorizon Portal</div>
         <p class="prod-desc" data-it="Portale editoriale di quantum threat intelligence. Analisi, report e aggiornamenti sulla minaccia post-quantistica per il mercato italiano." data-en="Editorial portal for quantum threat intelligence. Analysis, reports and updates on the post-quantum threat.">Portale editoriale di quantum threat intelligence. Analisi, report e aggiornamenti sulla minaccia post-quantistica per il mercato italiano.</p>
       </a>
-    </div>
-
-    <div class="prods-grid">
-      <a href="https://q-intel-frontend.onrender.com" target="_blank" class="prod-card">
+      <a href="https://q-intel-frontend.onrender.com" target="_blank" rel="noopener" class="prod-card">
         <span class="badge-abs" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge badge-gold" data-it="Quantum · AI Security · Graph" data-en="Quantum · AI Security · Graph">Quantum · AI Security · Graph</span>
         <div class="prod-name gold">🔐 Q-INTEL</div>
         <p class="prod-desc" data-it="Grafo interattivo di intelligence su minacce quantum e AI. Nodi, relazioni e alert in tempo reale per analisti di sicurezza." data-en="Interactive intelligence graph on quantum and AI threats. Nodes, relations and real-time alerts for security analysts.">Grafo interattivo di intelligence su minacce quantum e AI. Nodi, relazioni e alert in tempo reale per analisti di sicurezza.</p>
       </a>
-      <a href="https://polint-frontend.onrender.com" target="_blank" class="prod-card red">
+      <a href="https://polint-frontend.onrender.com" target="_blank" rel="noopener" class="prod-card red">
         <span class="badge-abs" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge badge-red" data-it="Political Intelligence · Graph" data-en="Political Intelligence · Graph">Political Intelligence · Graph</span>
         <div class="prod-name red">🏛️ POLINT</div>
         <p class="prod-desc" data-it="Grafo delle reti di influenza politica italiana. Attori, relazioni e correlazioni da fonti pubbliche, alert e ranking di influenza generati da Claude AI. Correlazioni, non accuse." data-en="Graph of Italian political influence networks. Actors, relations and correlations from public sources, alerts and influence ranking generated by Claude AI. Correlations, not accusations.">Grafo delle reti di influenza politica italiana. Attori, relazioni e correlazioni da fonti pubbliche, alert e ranking di influenza generati da Claude AI. Correlazioni, non accuse.</p>
       </a>
-      <a href="https://usaint-frontend.onrender.com" target="_blank" class="prod-card" style="border-left-color:#E8772E;">
+      <a href="https://usaint-frontend.onrender.com" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#E8772E;">
         <span class="badge-abs" style="background:#E8772E;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(232,119,46,0.1);color:#E8772E;" data-it="US Political Intelligence · Graph" data-en="US Political Intelligence · Graph">US Political Intelligence · Graph</span>
         <div class="prod-name" style="color:#E8772E;">🦅 USAINT</div>
         <p class="prod-desc" data-it="Grafo delle reti di influenza politica USA. Lobbying, PAC, finanziamenti elettorali e relazioni tra Casa Bianca, Congresso e media, da fonti pubbliche analizzate da Claude AI. Correlazioni, non accuse." data-en="Graph of US political influence networks. Lobbying, PACs, campaign funding and relations between the White House, Congress and media, from public sources analyzed by Claude AI. Correlations, not accusations.">Grafo delle reti di influenza politica USA. Lobbying, PAC, finanziamenti elettorali e relazioni tra Casa Bianca, Congresso e media, da fonti pubbliche analizzate da Claude AI. Correlazioni, non accuse.</p>
       </a>
-      <a href="https://qsen-frontend.onrender.com" target="_blank" class="prod-card" style="border-left-color:#2BB6C4;">
+      <a href="https://qsen-frontend.onrender.com" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#2BB6C4;">
         <span class="badge-abs" style="background:#2BB6C4;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(43,182,196,0.1);color:#1c8c98;" data-it="Quantum Sensing · Dual-use" data-en="Quantum Sensing · Dual-use">Quantum Sensing · Dual-use</span>
         <div class="prod-name" style="color:#1c8c98;">🛰️ QSEN</div>
         <p class="prod-desc" data-it="Piattaforma dual-use di sensing quantistico: un solo core, quattro missioni — diagnostica magnetica, difesa cibernetica, navigazione GPS-free e rilevamento magnetico-gravimetrico. Stessa fisica, scenari diversi." data-en="Dual-use quantum sensing platform: one core, four missions — magnetic diagnostics, cyber defense, GPS-free navigation and magnetic-gravimetric detection. Same physics, different scenarios.">Piattaforma dual-use di sensing quantistico: un solo core, quattro missioni — diagnostica magnetica, difesa cibernetica, navigazione GPS-free e rilevamento magnetico-gravimetrico. Stessa fisica, scenari diversi.</p>
       </a>
-      <a href="https://aerosentinel.onrender.com" target="_blank" class="prod-card" style="border-left-color:#1565C0;">
+      <a href="https://aerosentinel.onrender.com" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#1565C0;">
         <span class="badge-abs" style="background:#1565C0;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(21,101,192,0.1);color:#1565C0;" data-it="Global Security · OSINT" data-en="Global Security · OSINT">Global Security · OSINT</span>
         <div class="prod-name" style="color:#1565C0;">✈️ AEROSENTINEL</div>
         <p class="prod-desc" data-it="Piattaforma di Global Security Intelligence per il settore aerospaziale. Monitora esclusivamente fonti ufficiali (CISA, EASA, FAA, Dipartimento di Stato USA, UK FCDO) e genera briefing executive e threat assessment per eventi con Claude AI. Demo live." data-en="Global Security Intelligence platform for the aerospace sector. Monitors exclusively official sources (CISA, EASA, FAA, US State Department, UK FCDO) and generates executive briefings and event threat assessments with Claude AI. Live demo.">Piattaforma di Global Security Intelligence per il settore aerospaziale. Monitora esclusivamente fonti ufficiali (CISA, EASA, FAA, Dipartimento di Stato USA, UK FCDO) e genera briefing executive e threat assessment per eventi con Claude AI. Demo live.</p>
       </a>
-      <a href="https://geopolitical-radar-frontend.onrender.com" target="_blank" class="prod-card" style="border-left-color:#0a7e96;">
+      <a href="https://geopolitical-radar-frontend.onrender.com" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#0a7e96;">
         <span class="badge-abs" style="background:#0a7e96;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(10,126,150,0.1);color:#0a7e96;" data-it="Geopolitical Intelligence · Radar" data-en="Geopolitical Intelligence · Radar">Geopolitical Intelligence · Radar</span>
         <div class="prod-name" style="color:#0a7e96;">📡 GEORADAR</div>
         <p class="prod-desc" data-it="Radar geopolitico in tempo reale con sonar circolare. Monitoraggio crisi, hotspot e previsioni di escalation (72H, 7G, 30G) con analisi AI di fonti OSINT militari e difesa." data-en="Real-time geopolitical radar with circular sonar display. Crisis monitoring, hotspots and escalation predictions (72H, 7D, 30D) with AI analysis of military and defense OSINT sources.">Radar geopolitico in tempo reale con sonar circolare. Monitoraggio crisi, hotspot e previsioni di escalation (72H, 7G, 30G) con analisi AI di fonti OSINT militari e difesa.</p>
       </a>
-      <a href="https://github.com/remo12262/token-saver" target="_blank" class="prod-card" style="border-left-color:#6366f1;">
+      <a href="https://github.com/remo12262/token-saver" target="_blank" rel="noopener" class="prod-card" style="border-left-color:#6366f1;">
         <span class="badge-abs" style="background:#6366f1;" data-it="Nuovo" data-en="New">Nuovo</span>
         <span class="prod-badge" style="background:rgba(99,102,241,0.1);color:#6366f1;" data-it="Open Source · Python SDK" data-en="Open Source · Python SDK">Open Source · Python SDK</span>
         <div class="prod-name" style="color:#6366f1;">🧰 TOKEN-SAVER</div>
@@ -351,7 +397,7 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
         <div class="inv-desc" data-it="Anno entro cui le organizzazioni devono completare la migrazione post-quantum" data-en="Year by which organizations must complete post-quantum migration">Anno entro cui le organizzazioni devono completare la migrazione post-quantum</div>
       </div>
       <div class="inv-box">
-        <div class="inv-n">16</div>
+        <div class="inv-n">19</div>
         <div class="inv-l" data-it="Piattaforme e strumenti" data-en="Platforms and tools">Piattaforme e strumenti</div>
         <div class="inv-desc" data-it="Presentati in questa pagina, ciascuno con il proprio link" data-en="Presented on this page, each with its own link">Presentati in questa pagina, ciascuno con il proprio link</div>
       </div>
@@ -375,17 +421,21 @@ footer { background: var(--ink); color: rgba(255,255,255,0.3); padding: 2rem 3re
 <footer>
   <div class="foot-logo">QuantumHorizon</div>
   <div class="foot-links">
-    <a href="https://qstrategix.com" target="_blank">Q-STRATEGIX</a>
-    <a href="https://quantumcyberlabs.com" target="_blank">QuantumCyberLabs</a>
-    <a href="https://healthhorizon.it" target="_blank">HealthHorizon</a>
-    <a href="https://qcryptohub.com" target="_blank">QCryptoHub</a>
-    <a href="https://qsen-frontend.onrender.com" target="_blank">QSEN</a>
-    <a href="https://aerosentinel.onrender.com" target="_blank">AEROSENTINEL</a>
-    <a href="https://geopolitical-radar-frontend.onrender.com" target="_blank">GEORADAR</a>
-    <a href="https://quantumhorizon.it" target="_blank">QuantumHorizon.it</a>
-    <a href="https://github.com/remo12262/token-saver" target="_blank">TOKEN-SAVER</a>
+    <a href="https://qstrategix.com" target="_blank" rel="noopener">Q-STRATEGIX</a>
+    <a href="https://quantumcyberlabs.com" target="_blank" rel="noopener">QuantumCyberLabs</a>
+    <a href="https://healthhorizon.it" target="_blank" rel="noopener">HealthHorizon</a>
+    <a href="https://qcryptohub.com" target="_blank" rel="noopener">QCryptoHub</a>
+    <a href="https://qsen-frontend.onrender.com" target="_blank" rel="noopener">QSEN</a>
+    <a href="https://aerosentinel.onrender.com" target="_blank" rel="noopener">AEROSENTINEL</a>
+    <a href="https://geopolitical-radar-frontend.onrender.com" target="_blank" rel="noopener">GEORADAR</a>
+    <a href="https://quantumhorizon.it" target="_blank" rel="noopener">QuantumHorizon.it</a>
+    <a href="https://github.com/remo12262/token-saver" target="_blank" rel="noopener">TOKEN-SAVER</a>
   </div>
   <div class="foot-copy">© 2025 QuantumHorizon · Made in Italy</div>
+  <div class="foot-parent">
+    <span data-it="Parte del progetto" data-en="Part of the">Parte del progetto</span>
+    <a href="https://www.quantumhorizon.it" data-it="Quantum Horizon Italia" data-en="Quantum Horizon Italy">Quantum Horizon Italia</a><span data-it=", il portale italiano sul computer quantistico" data-en=" project, the Italian portal on quantum computing">, il portale italiano sul computer quantistico</span>
+  </div>
 </footer>
 
 <div class="social-bar">
